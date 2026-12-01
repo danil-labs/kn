@@ -43,3 +43,13 @@ Usa una rama de tarea y PR; verifica los checks antes de integrar. Publica o mer
 Conserva nombres Git donde corresponda, sin prometer argumentos o semánticas que no estén implementados. Los cambios de salida requieren actualizar `docs/CLI.md` y pruebas de consumidores. Escribe documentación y mensajes en español; identificadores de protocolo en inglés.
 
 `README.md` explica el arranque; `ARCHITECTURE.md`, el sistema actual; `INVARIANTS.md`, las garantías comprobables; `CONTRIBUTING.md`, el flujo de contribución; `SECURITY.md`, el alcance de seguridad; `docs/RUST-AND-COLLABORATION.md`, la evaluación y el diseño cloud pendiente. No dupliques estas fuentes en archivos de instrucciones por proveedor.
+
+## Referencia a `danil-workspace`
+
+Este repositorio forma parte del ecosistema Danil. La guía maestra y la arquitectura cross-repo viven en [`danil-labs/danil-workspace`](https://github.com/danil-labs/danil-workspace):
+
+- **Reglas universales (`AGENTS.md` único, cero `CLAUDE.md`):** `danil-workspace/AGENTS.md` (`../AGENTS.md` en el workspace local).
+- **Mapa del ecosistema y arquitectura:** `danil-workspace/docs/architecture/SYSTEM.md` y `danil-workspace/docs/ARCHITECTURE.md`.
+- **Codemap de referencia:** `danil-workspace/docs/codemap/README.md`.
+
+> Política obligatoria: este repositorio mantiene `AGENTS.md` en su raíz como única guía para todos los agentes y modelos. No crear ni mantener archivos `CLAUDE.md`.
