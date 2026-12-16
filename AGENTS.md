@@ -53,3 +53,5 @@ Este repositorio forma parte del ecosistema Danil. La guía maestra y la arquite
 - **Codemap de referencia:** `danil-workspace/docs/codemap/README.md`.
 
 > Política obligatoria: este repositorio mantiene `AGENTS.md` en su raíz como única guía para todos los agentes y modelos. No crear ni mantener archivos `CLAUDE.md`.
+
+- **Datos de clientes prohibidos:** Nunca uses nombres, dominios, correos, teléfonos ni `org_id` de clientes reales en código, ejemplos, placeholders, tests ni docs (validado en CI por `scripts/check-no-client-data.mjs`).
